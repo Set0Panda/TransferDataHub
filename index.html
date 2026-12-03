@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Players · TransferDataHub</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="wordmark" href="./">TransferDataHub</a>
+      <nav class="sitenav"><a href="./" aria-current="page">Players</a><a href="privacy.html">Privacy</a></nav>
+      <span class="asof" id="count"></span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="page-head">
+      <h1>League of Legends players</h1>
+      <p class="dek">Career prize money, contract status and reported pay for professional players. Every figure links to its source.</p>
+    </div>
+
+    <form class="controls" id="controls" role="search" onsubmit="return false">
+      <label class="search"><span class="vh">Search players</span>
+        <input id="q" type="search" placeholder="Search by handle, name or team" autocomplete="off"></label>
+      <label><span>League</span><select id="league"><option value="">All</option></select></label>
+      <label><span>Role</span><select id="role"><option value="">All</option></select></label>
+      <label><span>Sort by</span><select id="sort">
+        <option value="prize">Prize money</option>
+        <option value="contract">Contract expiry</option>
+        <option value="handle">Handle</option>
+      </select></label>
+    </form>
+
+    <table class="ledger directory">
+      <thead><tr>
+        <th>Player</th><th>Team</th><th>Role</th><th>Nationality</th>
+        <th class="num">Contract until</th><th class="num">World titles</th><th class="num">Prize money</th>
+      </tr></thead>
+      <tbody id="rows"><tr><td colspan="7" class="muted">Loading…</td></tr></tbody>
+    </table>
+    <p class="note" id="empty" hidden>No players match those filters.</p>
+  </main>
+
+  <footer class="wrap colophon">
+    <p>Built from public sources: tournament records, team announcements and press reports. Players can ask for corrections or removal;
+      see the <a href="privacy.html">privacy notice</a>.</p>
+  </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/directory.js"></script>
+</body>
+</html>
