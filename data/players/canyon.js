@@ -20,8 +20,8 @@ window.TDH_PLAYERS.canyon = {
       endSeason: 2026,
       announced: "2026-11-16",
       status: "verified",
-      note: "Gen.G announced on 2026-11-16 that his contract had expired (he had re-signed for 2026 a day after expiry in 2025). Press reported a one-year deal with a player option for 2028 at Hanwha Life Esports; LoLNow-based trackers cite an HLE welcome post on 2026-11-24. HLE contract length is not officially disclosed.",
-      sources: ["strafe-geng-farewell", "strafe-kiin-canyon-hle", "inven-canyon-2025"]
+      note: "Gen.G announced on 2026-11-16 that his contract had expired (he had re-signed for 2026 a day after expiry in 2025). Press reported a one-year deal with a player option for 2028 at Hanwha Life Esports; LoLNow-based trackers cite an HLE welcome post on 2026-11-24. HLE contract length is not officially disclosed. Leaguepedia now lists him with Hanwha Life (no contract end shown).",
+      sources: ["strafe-geng-farewell", "strafe-kiin-canyon-hle", "inven-canyon-2025", "lp-canyon"]
     },
 
     prize: {
@@ -81,6 +81,7 @@ window.TDH_PLAYERS.canyon = {
       "strafe-geng-farewell": { label: "Strafe: Gen.G bids farewell to Kiin and Canyon as contracts expire", url: "https://www.strafe.com/news/read/geng-bids-farewell-to-kiin-and-canyon-as-contracts-expire/" },
       "strafe-kiin-canyon-hle": { label: "Strafe: Kiin and Canyon reportedly sign with Hanwha Life for 2027", url: "https://www.strafe.com/news/read/kiin-and-canyon-reportedly-sign-with-hanwha-life-for-the-2027-lck-season" },
       "inven-canyon-2025": { label: "Inven Global: Canyon re-signs with Gen.G (2025-11-18)", url: "https://www.invenglobal.com/articles/19909/canyon-re-signs-with-geng-commits-to-2026-worlds-championship-push" },
-      "sheep-who-canyon": { label: "Sheep Esports: Who is Canyon (birth date, via search snippet)", url: "https://www.sheepesports.com/en/articles/who-is-canyon/en" }
+      "sheep-who-canyon": { label: "Sheep Esports: Who is Canyon (birth date, via search snippet)", url: "https://www.sheepesports.com/en/articles/who-is-canyon/en" },
+      "lp-canyon": { label: "Leaguepedia: Canyon (infobox; contract end from Global Contract Database)", url: "https://lol.fandom.com/wiki/Canyon" }
     }
   };

@@ -20,8 +20,8 @@ window.TDH_PLAYERS.keria = {
       endSeason: 2029,
       announced: "2026-04-26",
       status: "verified",
-      note: "Three-year extension announced by T1 on 2026-04-26 at an LCK home-ground fan meeting; replaced a two-year deal that ran to Nov 2026. Financial terms not disclosed.",
-      sources: ["keria-extension", "wiki-keria"]
+      note: "Three-year extension announced by T1 on 2026-04-26 at an LCK home-ground fan meeting; replaced a two-year deal that ran to Nov 2026. Financial terms not disclosed. Leaguepedia lists the contract end as 2029-11-19.",
+      sources: ["keria-extension", "wiki-keria", "lp-keria"]
     },
 
     prize: {
@@ -75,6 +75,7 @@ window.TDH_PLAYERS.keria = {
     sources: {
       "ee-years": { label: "Esports Earnings: Keria, results by year", url: "https://www.esportsearnings.com/players/76230-keria-ryu-min-seok/results-by-year" },
       "keria-extension": { label: "Inven Global: Keria signs 3-year extension with T1 through 2029", url: "https://www.invenglobal.com/datalab/articles/21320/keria-signs-3-year-extension-with-t1-staying-through-2029" },
-      "wiki-keria": { label: "Wikipedia: Keria (gamer)", url: "https://en.wikipedia.org/wiki/Keria_(gamer)" }
+      "wiki-keria": { label: "Wikipedia: Keria (gamer)", url: "https://en.wikipedia.org/wiki/Keria_(gamer)" },
+      "lp-keria": { label: "Leaguepedia: Keria (infobox; contract end from Global Contract Database)", url: "https://lol.fandom.com/wiki/Keria" }
     }
   };

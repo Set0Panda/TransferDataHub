@@ -20,8 +20,8 @@ window.TDH_PLAYERS.kiin = {
       endSeason: 2026,
       announced: "2026-11-16",
       status: "verified",
-      note: "Gen.G announced on 2026-11-16 that his contract had expired. Press (Kookmin Ilbo via Strafe, 2026-11-18) reported a one-year deal with Hanwha Life Esports for 2027; LoLNow and Wikipedia-based trackers cite an HLE welcome post on 2026-11-26. HLE contract length is not officially disclosed.",
-      sources: ["strafe-geng-farewell", "strafe-kiin-canyon-hle", "hotspawn-lck27"]
+      note: "Gen.G announced on 2026-11-16 that his contract had expired. Press (Kookmin Ilbo via Strafe, 2026-11-18) reported a one-year deal with Hanwha Life Esports for 2027; LoLNow and Wikipedia-based trackers cite an HLE welcome post on 2026-11-26. HLE contract length is not officially disclosed. Leaguepedia now lists him with Hanwha Life (no contract end shown).",
+      sources: ["strafe-geng-farewell", "strafe-kiin-canyon-hle", "hotspawn-lck27", "lp-kiin"]
     },
 
     prize: {
@@ -80,6 +80,7 @@ window.TDH_PLAYERS.kiin = {
       "strafe-geng-farewell": { label: "Strafe: Gen.G bids farewell to Kiin and Canyon as contracts expire", url: "https://www.strafe.com/news/read/geng-bids-farewell-to-kiin-and-canyon-as-contracts-expire/" },
       "strafe-kiin-canyon-hle": { label: "Strafe: Kiin and Canyon reportedly sign with Hanwha Life for 2027", url: "https://www.strafe.com/news/read/kiin-and-canyon-reportedly-sign-with-hanwha-life-for-the-2027-lck-season" },
       "hotspawn-lck27": { label: "Hotspawn: LCK 2027 roster tracker", url: "https://www.hotspawn.com/league-of-legends/news/lck-2027-roster-tracker" },
-      "lp-birth": { label: "Liquipedia: Kiin (birth date, via search snippet)", url: "https://liquipedia.net/leagueoflegends/Kiin" }
+      "lp-birth": { label: "Liquipedia: Kiin (birth date, via search snippet)", url: "https://liquipedia.net/leagueoflegends/Kiin" },
+      "lp-kiin": { label: "Leaguepedia: Kiin (infobox; contract end from Global Contract Database)", url: "https://lol.fandom.com/wiki/Kiin" }
     }
   };

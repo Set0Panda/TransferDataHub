@@ -14,5 +14,12 @@ window.TDH_MANIFEST = [
   "gumayusi",
   "kanavi",
   "zeka",
-  "showmaker"
+  "showmaker",
+  "knight",
+  "bin",
+  "xun",
+  "on",
+  "viper",
+  "caps",
+  "hanssama"
 ];

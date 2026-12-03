@@ -5,10 +5,11 @@ window.TDH_WINDOW = { label: "2027 transfer window", season: 2027 };
 window.TDH_TRANSFERS = [
   {
     date: "2026-11-25", player: "zeus", type: "transfer", from: "Hanwha Life Esports", to: "T1",
-    length: "Three years, to 2029", status: "reported",
+    length: "Three years, to 2029", status: "verified",
+    note: "Contract end 2029-11-19 recorded in Riot's Global Contract Database (via Leaguepedia).",
     sources: [
-      { label: "The Loadout", url: "https://theloadout.com/league-of-legends-zeus-set-for-t1-return-on-three" },
-      { label: "Hotspawn tracker", url: "https://www.hotspawn.com/league-of-legends/news/lck-2027-roster-tracker" }
+      { label: "Leaguepedia (contract database)", url: "https://lol.fandom.com/wiki/Zeus" },
+      { label: "The Loadout", url: "https://theloadout.com/league-of-legends-zeus-set-for-t1-return-on-three" }
     ]
   },
   {

@@ -7,6 +7,7 @@ window.TDH_PLAYERS.zeka = {
     id: "zeka",
     handle: "Zeka",
     name: "Kim Geon-woo",
+    nativeName: "김건우",
     born: "2002-11-28",
     nationality: "South Korea",
     role: "Mid",
@@ -17,9 +18,9 @@ window.TDH_PLAYERS.zeka = {
     contract: {
       team: "Hanwha Life Esports",
       endSeason: 2027,
-      status: "reported",
-      note: "Sheep Esports lists his Hanwha Life contract as active to Nov 15, 2027 (seen via search snippet only). No signing announcement or length report was found. Financial terms not disclosed.",
-      sources: ["sheep-zeka", "hotspawn-lck27"]
+      status: "verified",
+      note: "Sheep Esports lists his Hanwha Life contract as active to Nov 15, 2027 (seen via search snippet only). No signing announcement or length report was found. Financial terms not disclosed. Leaguepedia lists the contract end as 2027-11-15.",
+      sources: ["sheep-zeka", "hotspawn-lck27", "lp-contract"]
     },
 
     prize: {
@@ -70,6 +71,7 @@ window.TDH_PLAYERS.zeka = {
       "ee-years": { label: "Esports Earnings: Zeka, results by year", url: "https://www.esportsearnings.com/players/103768-zeka-kim-geon-woo/results-by-year" },
       "sheep-zeka": { label: "Sheep Esports: Zeka (Kim Geon-woo) player profile (contract end, via search snippet)", url: "https://www.sheepesports.com/en/lol/players/Zeka%20(Kim%20Geon-woo)" },
       "hotspawn-lck27": { label: "Hotspawn: LCK 2027 roster tracker", url: "https://www.hotspawn.com/league-of-legends/news/lck-2027-roster-tracker" },
-      "lp-zeka": { label: "Liquipedia: Zeka (birth date, via search snippet)", url: "https://liquipedia.net/leagueoflegends/Zeka" }
+      "lp-zeka": { label: "Liquipedia: Zeka (birth date, via search snippet)", url: "https://liquipedia.net/leagueoflegends/Zeka" },
+      "lp-contract": { label: "Leaguepedia: Zeka (infobox; contract end from Global Contract Database)", url: "https://lol.fandom.com/wiki/Zeka_(Kim_Geon-woo)" }
     }
   };

@@ -17,7 +17,9 @@
     return { text: longDate(born), age: String(a), n: a };
   }
 
-  const COUNTRY = { "South Korea": "KOR", "China": "CHN", "Vietnam": "VIE", "Taiwan": "TPE", "Japan": "JPN", "United States": "USA", "Canada": "CAN" };
+  const COUNTRY = { "South Korea": "KOR", "China": "CHN", "Vietnam": "VIE", "Taiwan": "TPE", "Japan": "JPN", "United States": "USA", "Canada": "CAN",
+    "Denmark": "DEN", "France": "FRA", "Germany": "GER", "Spain": "ESP", "Poland": "POL", "Sweden": "SWE", "Netherlands": "NED",
+    "Belgium": "BEL", "Czech Republic": "CZE", "Slovenia": "SLO", "Greece": "GRE", "Turkey": "TUR", "United Kingdom": "GBR", "Brazil": "BRA" };
   const country = (n) => COUNTRY[n] || n || "";
 
   // ---------- teams ----------
@@ -33,12 +35,15 @@
     const c = p.contract, yr = new Date(p.asOf).getFullYear();
     if (!c) return { text: "–", sort: 9999 };
     if (c.team && c.team !== p.team) return { text: "New deal", sub: "length not disclosed", sort: 9998, moved: true, prev: c };
+    // Ended with the latest season and no renewal on record: show it as expired, not current.
+    if (c.endSeason <= yr) return { text: "Expired", sort: c.endSeason, expired: true, status: c.status, c, prev: c };
     const final = c.endSeason === yr + 1;
     return { text: String(c.endSeason), sort: c.endSeason, final, status: c.status, c };
   }
   const contractCell = (p) => {
     const k = contract(p);
     if (k.moved) return `<span class="muted">New deal</span>`;
+    if (k.expired) return `<span class="muted" title="Contract ended after the ${k.c.endSeason} season; no renewal found">Expired</span>`;
     if (k.final) return `<span class="final" title="Final contract year">${k.text}</span>`;
     return k.text;
   };

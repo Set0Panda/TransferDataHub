@@ -19,9 +19,9 @@ window.TDH_PLAYERS.peyz = {
       team: "T1",
       endSeason: 2028,
       announced: "2025-11-19",
-      status: "reported",
-      note: "T1 announced the signing on 2025-11-19 without stating a length. The 2028 end date comes from press (and Leaguepedia, per The Loadout). Financial terms not disclosed.",
-      sources: ["peyz-inven", "peyz-esn", "loadout-zeus"]
+      status: "verified",
+      note: "T1 announced the signing on 2025-11-19 without stating a length. The 2028 end date comes from press (and Leaguepedia, per The Loadout). Financial terms not disclosed. Leaguepedia lists the contract end as 2028-11-20.",
+      sources: ["peyz-inven", "peyz-esn", "loadout-zeus", "lp-contract"]
     },
 
     prize: {
@@ -74,6 +74,7 @@ window.TDH_PLAYERS.peyz = {
       "peyz-inven": { label: "Inven Global: T1 signs former Gen.G AD carry Peyz", url: "https://www.invenglobal.com/articles/19914/t1-signs-former-geng-ad-carry-peyz-as-kerias-new-bot-lane-partner" },
       "peyz-esn": { label: "Esports News UK: T1 sign Peyz for 2026; contract extends to 2028", url: "https://esports-news.co.uk/?p=169169" },
       "loadout-zeus": { label: "The Loadout: Zeus set for T1 return (cites Leaguepedia end dates)", url: "https://theloadout.com/league-of-legends-zeus-set-for-t1-return-on-three" },
-      "lp-peyz": { label: "Leaguepedia: Peyz (birth date)", url: "https://lol.fandom.com/wiki/Peyz" }
+      "lp-peyz": { label: "Leaguepedia: Peyz (birth date)", url: "https://lol.fandom.com/wiki/Peyz" },
+      "lp-contract": { label: "Leaguepedia: Peyz (infobox; contract end from Global Contract Database)", url: "https://lol.fandom.com/wiki/Peyz" }
     }
   };

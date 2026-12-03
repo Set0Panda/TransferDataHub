@@ -19,9 +19,9 @@ window.TDH_PLAYERS.chovy = {
       team: "Gen.G",
       endSeason: 2027,
       announced: "2024-11",
-      status: "reported",
-      note: "Re-signed with Gen.G after Worlds 2024; esports.gg reported Chovy and Ruler signed until 2027. Not re-checked against a Gen.G primary post. Financial terms not disclosed.",
-      sources: ["esportsgg-genG", "wiki-chovy"]
+      status: "verified",
+      note: "Re-signed with Gen.G after Worlds 2024; esports.gg reported Chovy and Ruler signed until 2027. Not re-checked against a Gen.G primary post. Financial terms not disclosed. Leaguepedia lists the contract end as 2027-11-15.",
+      sources: ["esportsgg-genG", "wiki-chovy", "lp-chovy"]
     },
 
     prize: {
@@ -77,6 +77,7 @@ window.TDH_PLAYERS.chovy = {
     sources: {
       "ee-years": { label: "Esports Earnings: Chovy, results by year", url: "https://www.esportsearnings.com/players/51473-chovy-jeong-ji-hoon/results-by-year" },
       "esportsgg-genG": { label: "esports.gg: Chovy and Ruler sign three-year contract with Gen.G", url: "https://esports.gg/news/league-of-legends/chovy-and-ruler-sign-three-year-contract-with-gen-g/" },
-      "wiki-chovy": { label: "Wikipedia: Chovy (gamer)", url: "https://en.wikipedia.org/wiki/Chovy_(gamer)" }
+      "wiki-chovy": { label: "Wikipedia: Chovy (gamer)", url: "https://en.wikipedia.org/wiki/Chovy_(gamer)" },
+      "lp-chovy": { label: "Leaguepedia: Chovy (infobox; contract end from Global Contract Database)", url: "https://lol.fandom.com/wiki/Chovy" }
     }
   };

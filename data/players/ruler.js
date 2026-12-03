@@ -19,9 +19,9 @@ window.TDH_PLAYERS.ruler = {
       team: "Gen.G",
       endSeason: 2027,
       announced: "2024-11-20",
-      status: "reported",
-      note: "Wikipedia and esports.gg report a three-year deal on his return to Gen.G (announced 2024-11-20), i.e. 2025-2027. Not re-checked against a Gen.G primary post. Financial terms not disclosed.",
-      sources: ["esportsgg-genG", "wiki-ruler"]
+      status: "verified",
+      note: "Wikipedia and esports.gg report a three-year deal on his return to Gen.G (announced 2024-11-20), i.e. 2025-2027. Not re-checked against a Gen.G primary post. Financial terms not disclosed. Leaguepedia lists the contract end as 2027-11-15.",
+      sources: ["esportsgg-genG", "wiki-ruler", "lp-ruler"]
     },
 
     prize: {
@@ -82,6 +82,7 @@ window.TDH_PLAYERS.ruler = {
     sources: {
       "ee-years": { label: "Esports Earnings: Ruler, results by year", url: "https://www.esportsearnings.com/players/28954-ruler-park-jae-hyuk/results-by-year" },
       "esportsgg-genG": { label: "esports.gg: Chovy and Ruler sign three-year contract with Gen.G", url: "https://esports.gg/news/league-of-legends/chovy-and-ruler-sign-three-year-contract-with-gen-g/" },
-      "wiki-ruler": { label: "Wikipedia: Ruler (gamer)", url: "https://en.wikipedia.org/wiki/Ruler_(gamer)" }
+      "wiki-ruler": { label: "Wikipedia: Ruler (gamer)", url: "https://en.wikipedia.org/wiki/Ruler_(gamer)" },
+      "lp-ruler": { label: "Leaguepedia: Ruler (infobox; contract end from Global Contract Database)", url: "https://lol.fandom.com/wiki/Ruler" }
     }
   };

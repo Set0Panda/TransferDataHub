@@ -19,9 +19,9 @@ window.TDH_PLAYERS.gumayusi = {
       team: "Hanwha Life Esports",
       endSeason: 2027,
       announced: "2025-11-23",
-      status: "reported",
-      note: "HLE announced the signing on 2025-11-23 without a length. Hotspawn reported a two-year deal; Sheep Esports lists the contract as active to Nov 15, 2027 (seen via search snippet only). Financial terms not disclosed.",
-      sources: ["inven-guma-hle", "hotspawn-guma-hle", "wiki-gumayusi"]
+      status: "verified",
+      note: "HLE announced the signing on 2025-11-23 without a length. Hotspawn reported a two-year deal; Sheep Esports lists the contract as active to Nov 15, 2027 (seen via search snippet only). Financial terms not disclosed. Leaguepedia lists the contract end as 2027-11-15.",
+      sources: ["inven-guma-hle", "hotspawn-guma-hle", "wiki-gumayusi", "lp-gumayusi"]
     },
 
     prize: {
@@ -76,6 +76,7 @@ window.TDH_PLAYERS.gumayusi = {
       "ee-years": { label: "Esports Earnings: Gumayusi, results by year", url: "https://www.esportsearnings.com/players/56456-gumayusi-lee-min-hyeong/results-by-year" },
       "inven-guma-hle": { label: "Inven Global: Gumayusi joins Hanwha Life Esports", url: "https://www.invenglobal.com/articles/19929/gumayusi-joins-hanwha-life-esports" },
       "hotspawn-guma-hle": { label: "Hotspawn: Gumayusi joins HLE to complete 2026 roster", url: "https://www.hotspawn.com/league-of-legends/news/gumayusi-joins-hanwha-life-esports-to-complete-2026-roster" },
-      "wiki-gumayusi": { label: "Wikipedia: Gumayusi", url: "https://en.wikipedia.org/wiki/Gumayusi" }
+      "wiki-gumayusi": { label: "Wikipedia: Gumayusi", url: "https://en.wikipedia.org/wiki/Gumayusi" },
+      "lp-gumayusi": { label: "Leaguepedia: Gumayusi (infobox; contract end from Global Contract Database)", url: "https://lol.fandom.com/wiki/Gumayusi" }
     }
   };

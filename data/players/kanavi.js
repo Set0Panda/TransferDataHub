@@ -19,8 +19,8 @@ window.TDH_PLAYERS.kanavi = {
       team: "Hanwha Life Esports",
       endSeason: 2026,
       status: "reported",
-      note: "Played 2026 for Hanwha Life Esports; that deal ended with the season. Wikipedia lists him at Dplus KIA for 2027, and LoLNow-based trackers cite Dplus posts around 2026-11-19/20. The Dplus KIA contract length is not disclosed. No primary announcement was read.",
-      sources: ["wiki-kanavi", "hotspawn-lck27"]
+      note: "Played 2026 for Hanwha Life Esports; that deal ended with the season. Wikipedia lists him at Dplus KIA for 2027, and LoLNow-based trackers cite Dplus posts around 2026-11-19/20. The Dplus KIA contract length is not disclosed. No primary announcement was read. Leaguepedia now lists him with Dplus KIA (no contract end shown).",
+      sources: ["wiki-kanavi", "hotspawn-lck27", "lp-kanavi"]
     },
 
     prize: {
@@ -73,6 +73,7 @@ window.TDH_PLAYERS.kanavi = {
     sources: {
       "ee-years": { label: "Esports Earnings: Kanavi, results by year", url: "https://www.esportsearnings.com/players/70813-kanavi-seo-jin-hyeok/results-by-year" },
       "wiki-kanavi": { label: "Wikipedia: Kanavi (gamer)", url: "https://en.wikipedia.org/wiki/Kanavi_(gamer)" },
-      "hotspawn-lck27": { label: "Hotspawn: LCK 2027 roster tracker", url: "https://www.hotspawn.com/league-of-legends/news/lck-2027-roster-tracker" }
+      "hotspawn-lck27": { label: "Hotspawn: LCK 2027 roster tracker", url: "https://www.hotspawn.com/league-of-legends/news/lck-2027-roster-tracker" },
+      "lp-kanavi": { label: "Leaguepedia: Kanavi (infobox; contract end from Global Contract Database)", url: "https://lol.fandom.com/wiki/Kanavi" }
     }
   };

@@ -3,7 +3,7 @@
   const T = window.TDH, e = T.esc;
   const $ = (id) => document.getElementById(id);
   const ROLE_ORDER = ["Top", "Jungle", "Mid", "Bot", "Support"];
-  const state = { team: "", role: "", q: "", sort: "prize", dir: -1 };
+  const state = { league: "", team: "", role: "", q: "", sort: "prize", dir: -1 };
   let players = [], byId = {}, sparkFrom = 2013, sparkTo = 2026;
 
   T.loadAll().then(list => {
@@ -35,7 +35,8 @@
     const moves = (window.TDH_TRANSFERS || []).slice().sort((a, b) => b.date.localeCompare(a.date));
     $("window-title").textContent = w.label.replace(/^./, c => c.toUpperCase());
     const confirmed = moves.filter(m => m.status === "verified").length;
-    $("window-meta").textContent = `LCK · ${moves.length} moves · ${confirmed} confirmed by clubs`;
+    const leagues = [...new Set(moves.map(m => byId[m.player]?.league).filter(Boolean))].join(", ");
+    $("window-meta").textContent = `${leagues ? leagues + " · " : ""}${moves.length} moves · ${confirmed} confirmed by clubs`;
     $("moves").tBodies[0].innerHTML = moves.map(m => {
       const p = byId[m.player];
       const name = p ? `<a href="player.html?p=${e(p.id)}">${e(p.handle)}</a><span class="real">${e(p.role)}</span>` : e(m.player);
@@ -55,10 +56,24 @@
   }
 
   // ---------- filters ----------
-  function buildFilters() {
-    const teams = [...new Set(players.map(p => p.team))].sort((a, b) => T.team(a).short.localeCompare(T.team(b).short));
-    $("teams").innerHTML = [`<button data-team="" aria-pressed="true">All</button>`]
+  const LEAGUE_ORDER = ["LCK", "LPL", "LEC", "LTA", "LCP"];
+  function buildTeams() {
+    const teams = [...new Set(players.filter(p => !state.league || p.league === state.league).map(p => p.team))]
+      .sort((a, b) => T.team(a).short.localeCompare(T.team(b).short));
+    $("teams").innerHTML = [`<button data-team="" aria-pressed="true">All teams</button>`]
       .concat(teams.map(t => `<button data-team="${e(t)}" aria-pressed="false" title="${e(t)}" style="--c:${e(T.team(t).color)}"><i></i>${e(T.team(t).short)}</button>`)).join("");
+  }
+  function buildFilters() {
+    const leagues = [...new Set(players.map(p => p.league))].sort((a, b) => (LEAGUE_ORDER.indexOf(a) + 99) % 99 - (LEAGUE_ORDER.indexOf(b) + 99) % 99);
+    $("leagues").innerHTML = [`<button data-league="" aria-pressed="true">All leagues</button>`]
+      .concat(leagues.map(l => `<button data-league="${e(l)}" aria-pressed="false">${e(l)}</button>`)).join("");
+    $("leagues").addEventListener("click", ev => {
+      const b = ev.target.closest("button"); if (!b) return;
+      state.league = b.dataset.league;
+      if (state.team && !players.some(p => p.team === state.team && (!state.league || p.league === state.league))) state.team = "";
+      buildTeams(); draw();
+    });
+    buildTeams();
     $("teams").addEventListener("click", ev => {
       const b = ev.target.closest("button"); if (!b) return;
       state.team = b.dataset.team; draw();
@@ -77,6 +92,7 @@
 
   function readUrl() {
     const u = new URLSearchParams(location.search);
+    if (u.get("league")) { state.league = u.get("league"); buildTeams(); }
     if (u.get("team")) state.team = u.get("team");
     if (u.get("role")) state.role = $("role").value = u.get("role");
     if (u.get("q")) { $("q").value = u.get("q"); state.q = u.get("q").toLowerCase(); }
@@ -84,6 +100,7 @@
   }
   function writeUrl() {
     const u = new URLSearchParams();
+    if (state.league) u.set("league", state.league);
     if (state.team) u.set("team", state.team);
     if (state.role) u.set("role", state.role);
     if (state.q) u.set("q", state.q);
@@ -96,6 +113,7 @@
     contract: p => p._contract, worlds: p => p._worlds, prize: p => p._prize };
 
   function draw() {
+    document.querySelectorAll("#leagues button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.league === state.league)));
     document.querySelectorAll("#teams button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.team === state.team)));
     document.querySelectorAll("#players th[data-sort]").forEach(th => {
       if (th.dataset.sort === state.sort) th.setAttribute("aria-sort", state.dir === 1 ? "ascending" : "descending");
@@ -103,7 +121,7 @@
     });
     const k = KEY[state.sort] || KEY.prize;
     const rows = players
-      .filter(p => (!state.team || p.team === state.team) && (!state.role || p.role === state.role) && (!state.q || p._search.includes(state.q)))
+      .filter(p => (!state.league || p.league === state.league) && (!state.team || p.team === state.team) && (!state.role || p.role === state.role) && (!state.q || p._search.includes(state.q)))
       .sort((a, b) => { const x = k(a), y = k(b); return (x < y ? -1 : x > y ? 1 : 0) * state.dir || b._prize - a._prize; });
 
     $("rows").innerHTML = rows.map(p => `

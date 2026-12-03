@@ -18,8 +18,17 @@ No file has `ownership`, `salary` or `model.salaryDefault`: no credible salary o
 | canyon | Hanwha Life Esports | 2026-12-03 | Gen.G deal expired 2026-11-16; HLE length undisclosed | As Kiin; reported one year plus a player option. HLE welcome post (2026-11-24) cited only by trackers | HLE primary post and length. Birth date from a Sheep Esports search snippet |
 | gumayusi | Hanwha Life Esports | 2026-12-03 | to 2027, announced 2025-11-23 | HLE announcement is official (Inven, Hotspawn); two-year length from Hotspawn, Nov 2027 end from a Sheep Esports snippet, so `reported` | No 2027 re-sign check needed (deal runs through it) |
 | kanavi | Dplus KIA | 2026-12-03 | HLE deal ended 2026; Dplus length undisclosed | Move to Dplus KIA rests on Wikipedia's infobox and tracker pages. Hotspawn gives no source; no Dplus primary post read | Dplus primary post, contract length, original HLE signing date |
-| zeka | Hanwha Life Esports | 2026-12-03 | to 2027 | `reported`: end date from a Sheep Esports profile snippet only; no announcement found. No Wikipedia article | `nativeName` omitted (not sourced). Announcement date, primary source |
+| zeka | Hanwha Life Esports | 2026-12-03 | to 2027 | `verified`: Leaguepedia end 2027-11-15; native name 김건우 from Leaguepedia | Announcement date and primary post |
 | showmaker | Dplus KIA | 2026-12-03 | re-signed for 2027, announced 2026-11-19 | Official Dplus KIA announcement (Inven, Strafe). `endSeason` 2027 is the minimum documented; length not stated | Contract length. Honours list only prize-paying events (EE) |
+| knight | Bilibili Gaming (LPL) | 2026-12-03 | to 2027, announced 2025-11-29 | `verified`: BLG announcement reported by Sheep Esports; Leaguepedia end 2027-11-16. Worlds 2026 champion and Finals MVP (Wikipedia) | |
+| bin | Bilibili Gaming (LPL) | 2026-12-03 | expired 2026-11-17 | Leaguepedia lists end 2026-11-17; no renewal found, so `reported` | `born` omitted: Leaguepedia says 2003-09-28, Esports Earnings says 2002-09-28. Renewal status |
+| xun | Bilibili Gaming (LPL) | 2026-12-03 | to 2027, announced 2025-12-01 | `reported`: BLG post said "next two years"; Leaguepedia end 2027-11-16 | |
+| on | Bilibili Gaming (LPL) | 2026-12-03 | to 2027, announced 2025-11-29 | As Knight | |
+| viper | Bilibili Gaming (LPL) | 2026-12-03 | expired 2026-11-17 | Sheep Esports and Leaguepedia both list end 2026-11-17 (an earlier draft said 2027 from a search snippet; corrected). Birth date 2000-10-19 from both. One `reported` pay note (agency said he took lower conditions, no amount) | Renewal status |
+| caps | G2 Esports (LEC) | 2026-12-03 | to 2027, announced 2025-04-11 | `verified`: G2 post (2025-04-11) via Sheep Esports; Leaguepedia end 2027-11-15. Salary note: G2 CEO said he took a reduced salary, and G2's GM said he probably remains the LEC's highest-paid player; no figure. `jurisdiction: "EU"`, birth year only | `nativeName` omitted |
+| hanssama | G2 Esports (LEC) | 2026-12-03 | to 2028, announced 2026-06 | `verified`: Leaguepedia end 2028-11-20 matches the CryptoBriefing report. `jurisdiction: "EU"`, birth year only | G2 primary post |
+
+Worlds 2026 champions are Bilibili Gaming (3-1 over Gen.G, per Wikipedia).
 
 ## Not done
 
@@ -27,4 +36,4 @@ Top all-time earners who are still active (priority 3) and other LCK starters (K
 
 ## Fetch notes
 
-Sheep Esports, Liquipedia, Dot Esports, esports.gg and dpm.lol blocked automated fetching (403); Leaguepedia returned 402. Wikipedia and Esports Earnings were fetched directly.
+Sheep Esports, Liquipedia, Dot Esports, esports.gg and dpm.lol blocked automated fetching (403) and Leaguepedia returned 402, but the browser pane loads Sheep Esports and Leaguepedia. Leaguepedia infobox contract ends (mirroring Riot's Global Contract Database) were read there on 2026-12-03 and used to upgrade several contracts to `verified`. Wikipedia and Esports Earnings were fetched directly. Not yet re-checked in the browser: Doran, Dplus KIA length for Kiin/Canyon/Kanavi, Siwoo and other new moves.

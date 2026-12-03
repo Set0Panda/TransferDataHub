@@ -24,7 +24,7 @@
     // Scenario modelling of a named person's pay is profiling under GDPR: off for EU players.
     const showScenario = !eu && hasSalary;
     const m = Object.assign({ valuationDefault: 200000000 }, player.model || {});
-    const remaining = c ? Array.from({ length: Math.max(0, c.endSeason - yr) }, (_, i) => yr + 1 + i) : [];
+    const remaining = c && !k.expired ? Array.from({ length: Math.max(0, c.endSeason - yr) }, (_, i) => yr + 1 + i) : [];
     const worlds = T.worldsHonour(player);
     const winYears = new Set(worlds ? String(worlds.years).split(",").map(y => +y.trim()) : []);
     const byYear = (p && p.byYear) || [];
@@ -39,13 +39,14 @@
     // contract block in the header
     let cVal = "–", cSub = "";
     if (k.moved) { cVal = "New deal"; cSub = `Length not disclosed${fn(...(k.prev.sources || []))}`; }
+    else if (k.expired) { cVal = "Expired"; cSub = `Ended after ${c.endSeason}; no renewal found ${statusTag(c.status)}${fn(...(c.sources || []))}`; }
     else if (c) {
       cVal = `Until ${c.endSeason}`;
       cSub = `${remaining.length} season${remaining.length === 1 ? "" : "s"} left${c.announced ? ` · signed ${month(c.announced.slice(0, 7))}` : ""} ${statusTag(c.status)}${fn(...(c.sources || []))}`;
     }
 
     app.innerHTML = `
-    <div class="crumbs"><a href="./">LCK</a><a href="./?team=${encodeURIComponent(player.team)}">${e(player.team)}</a><span>${e(player.handle)}</span></div>
+    <div class="crumbs"><a href="./?league=${encodeURIComponent(player.league)}">${e(player.league)}</a><a href="./?team=${encodeURIComponent(player.team)}">${e(player.team)}</a><span>${e(player.handle)}</span></div>
     <div class="p-head" style="--c:${e(team.color)}">
       <div>
         <h1>${e(player.handle)}</h1>

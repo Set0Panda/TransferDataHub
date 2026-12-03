@@ -20,8 +20,8 @@ window.TDH_PLAYERS.oner = {
       endSeason: 2028,
       announced: "2025-12-23",
       status: "verified",
-      note: "Extension through 2028 announced by T1 on 2025-12-23. Financial terms not disclosed.",
-      sources: ["oner-extension", "wiki-oner"]
+      note: "Extension through 2028 announced by T1 on 2025-12-23. Financial terms not disclosed. Leaguepedia lists the contract end as 2028-11-20.",
+      sources: ["oner-extension", "wiki-oner", "lp-oner"]
     },
 
     prize: {
@@ -74,6 +74,7 @@ window.TDH_PLAYERS.oner = {
     sources: {
       "ee-years": { label: "Esports Earnings: Oner, results by year", url: "https://www.esportsearnings.com/players/83598-oner-moon-hyeon-joon/results-by-year" },
       "oner-extension": { label: "Esports.net: Oner extends T1 contract through 2028 (T1 post, 2025-12-23)", url: "https://www.esports.net/news/lol/oner-extends-t1-league-of-legends-contract/" },
-      "wiki-oner": { label: "Wikipedia: Oner (gamer)", url: "https://en.wikipedia.org/wiki/Oner_(gamer)" }
+      "wiki-oner": { label: "Wikipedia: Oner (gamer)", url: "https://en.wikipedia.org/wiki/Oner_(gamer)" },
+      "lp-oner": { label: "Leaguepedia: Oner (infobox; contract end from Global Contract Database)", url: "https://lol.fandom.com/wiki/Oner" }
     }
   };

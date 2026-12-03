@@ -19,9 +19,9 @@ window.TDH_PLAYERS.zeus = {
       team: "T1",
       endSeason: 2029,
       announced: "2026-11-25",
-      status: "reported",
-      note: "Returns to T1 from Hanwha Life for 2027 on a three-year deal. The Loadout (2026-11-19) called it unconfirmed; Hotspawn and LoLNow later cited a T1 announcement on 2026-11-25. Not re-checked against a T1 primary post. Financial terms not disclosed.",
-      sources: ["loadout-zeus", "hotspawn-lck27", "wiki-zeus"]
+      status: "verified",
+      note: "Returns to T1 from Hanwha Life for 2027 on a three-year deal. The Loadout (2026-11-19) called it unconfirmed; Hotspawn and LoLNow later cited a T1 announcement on 2026-11-25. Not re-checked against a T1 primary post. Financial terms not disclosed. Leaguepedia lists the contract end as 2029-11-19.",
+      sources: ["loadout-zeus", "hotspawn-lck27", "wiki-zeus", "lp-zeus"]
     },
 
     prize: {
@@ -76,6 +76,7 @@ window.TDH_PLAYERS.zeus = {
       "ee-years": { label: "Esports Earnings: Zeus, results by year", url: "https://www.esportsearnings.com/players/91660-zeus-choi-woo-je/results-by-year" },
       "loadout-zeus": { label: "The Loadout: Zeus set for T1 return on three-year deal", url: "https://theloadout.com/league-of-legends-zeus-set-for-t1-return-on-three" },
       "hotspawn-lck27": { label: "Hotspawn: LCK 2027 roster tracker", url: "https://www.hotspawn.com/league-of-legends/news/lck-2027-roster-tracker" },
-      "wiki-zeus": { label: "Wikipedia: Zeus (gamer)", url: "https://en.wikipedia.org/wiki/Zeus_(gamer)" }
+      "wiki-zeus": { label: "Wikipedia: Zeus (gamer)", url: "https://en.wikipedia.org/wiki/Zeus_(gamer)" },
+      "lp-zeus": { label: "Leaguepedia: Zeus (infobox; contract end from Global Contract Database)", url: "https://lol.fandom.com/wiki/Zeus" }
     }
   };
