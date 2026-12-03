@@ -30,11 +30,15 @@ EU/UK players carry `jurisdiction: "EU"`, which means birth year only and no sal
 
 ## Layout
 
-- `index.html` + `js/directory.js`: players directory (search, league/role filters, sort)
+- `index.html` + `js/directory.js`: homepage: transfer window feed and players table (team/role filters, sortable columns)
 - `player.html` + `js/player.js`: player profile, prize chart and scenario; optional fields are skipped
 - `privacy.html`: privacy notice (draft; placeholders to fill before launch)
 - `js/common.js`: shared helpers and data loading
 - `css/style.css`: styles (light and dark)
+- `fonts/`: self-hosted IBM Plex (SIL OFL), so no font CDN sees visitors
+- `img/logo.svg`: site logo
+- `data/transfers.js`: off-season moves and re-signings shown on the homepage
+- `data/teams.js`: team short codes and colour swatches (no team logos)
 - `data/players/_manifest.js`: list of published player ids
 - `data/players/<id>.js`: one file per player, with sources (`faker.js` is the reference schema)
 - `docs/DATA_POLICY.md`, `docs/suppression.md`: data rules, GDPR checklist, removal list

@@ -3,51 +3,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Players · TransferDataHub</title>
+  <title>TransferDataHub · LCK contracts, transfers and earnings</title>
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="masthead">
     <div class="wrap masthead-inner">
-      <a class="wordmark" href="./">TransferDataHub</a>
-      <nav class="sitenav"><a href="./" aria-current="page">Players</a><a href="privacy.html">Privacy</a></nav>
-      <span class="asof" id="count"></span>
+      <a class="brand" href="./"><img src="img/logo.svg" alt="">TransferDataHub</a>
+      <nav class="sitenav"><a href="./" aria-current="page">LCK</a><a href="privacy.html">Privacy</a></nav>
+      <span class="meta" id="updated"></span>
     </div>
   </header>
 
   <main class="wrap">
-    <div class="page-head">
-      <h1>League of Legends players</h1>
-      <p class="dek">Career prize money, contract status and reported pay for professional players. Every figure links to its source.</p>
+    <div class="page-title">
+      <h1 id="window-title">Transfer window</h1>
+      <span class="meta" id="window-meta"></span>
     </div>
-
-    <form class="controls" id="controls" role="search" onsubmit="return false">
-      <label class="search"><span class="vh">Search players</span>
-        <input id="q" type="search" placeholder="Search by handle, name or team" autocomplete="off"></label>
-      <label><span>League</span><select id="league"><option value="">All</option></select></label>
-      <label><span>Role</span><select id="role"><option value="">All</option></select></label>
-      <label><span>Sort by</span><select id="sort">
-        <option value="prize">Prize money</option>
-        <option value="contract">Contract expiry</option>
-        <option value="handle">Handle</option>
-      </select></label>
-    </form>
-
-    <table class="ledger directory">
-      <thead><tr>
-        <th>Player</th><th>Team</th><th>Role</th><th>Nationality</th>
-        <th class="num">Contract until</th><th class="num">World titles</th><th class="num">Prize money</th>
-      </tr></thead>
-      <tbody id="rows"><tr><td colspan="7" class="muted">Loading…</td></tr></tbody>
+    <table class="grid" id="moves">
+      <thead><tr><th>Date</th><th>Player</th><th>Move</th><th class="hide-sm">Length</th><th>Status</th><th class="hide-sm">Source</th></tr></thead>
+      <tbody><tr><td colspan="6" class="empty">Loading…</td></tr></tbody>
     </table>
-    <p class="note" id="empty" hidden>No players match those filters.</p>
+
+    <div class="sec-head"><h2>Players</h2><span class="meta" id="count"></span></div>
+    <div class="filters">
+      <div class="seg" id="teams" role="group" aria-label="Filter by team"></div>
+      <label><span class="vh">Role</span><select id="role"><option value="">All roles</option></select></label>
+      <label style="display:contents"><span class="vh">Search players</span>
+        <input id="q" type="search" placeholder="Search players" autocomplete="off"></label>
+    </div>
+    <table class="grid" id="players">
+      <thead><tr>
+        <th data-sort="handle"><button>Player</button></th>
+        <th>Team</th>
+        <th data-sort="role"><button>Role</button></th>
+        <th class="num hide-sm" data-sort="age"><button>Age</button></th>
+        <th class="hide-sm">Nat.</th>
+        <th class="num" data-sort="contract"><button>Contract</button></th>
+        <th class="num" data-sort="worlds"><button>Worlds</button></th>
+        <th class="hide-sm">Prize by year</th>
+        <th class="num" data-sort="prize" aria-sort="descending"><button>Prize money</button></th>
+      </tr></thead>
+      <tbody id="rows"><tr><td colspan="9" class="empty">Loading…</td></tr></tbody>
+    </table>
   </main>
 
   <footer class="wrap colophon">
-    <p>Built from public sources: tournament records, team announcements and press reports. Players can ask for corrections or removal;
-      see the <a href="privacy.html">privacy notice</a>.</p>
+    <p>Prize money is each player's share of team winnings as recorded by Esports Earnings. Contracts come from team announcements;
+      entries marked <span class="tag rep">Reported</span> rest on press reports or roster trackers. Contract years in amber are a player's final year.</p>
+    <p>Built from public sources only. Players can ask for corrections or removal: see the <a href="privacy.html">privacy notice</a>.</p>
   </footer>
 
+  <script src="data/teams.js"></script>
+  <script src="data/transfers.js"></script>
   <script src="js/common.js"></script>
   <script src="js/directory.js"></script>
 </body>
