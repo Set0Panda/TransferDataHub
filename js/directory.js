@@ -17,6 +17,8 @@
     fillSelect("role", [...new Set(players.map(p => p.role))].sort((a, b) => ROLE_ORDER.indexOf(a) - ROLE_ORDER.indexOf(b)));
     readUrl();
     draw();
+  }).catch(() => {
+    $("rows").innerHTML = `<tr><td colspan="7" class="muted">The player list could not be loaded. Please try again later.</td></tr>`;
   });
 
   function fillSelect(id, values) {

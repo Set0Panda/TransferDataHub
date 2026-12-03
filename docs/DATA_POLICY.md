@@ -33,7 +33,7 @@ The page already enforces the first two:
 - [ ] **Requests workflow.** Handle access, rectification, erasure, restriction and objection requests within one month. Verify identity through the team or a verified social account. Log each request.
 - [ ] **Suppression list.** When a profile is erased, add the player to `docs/suppression.md` (handle plus a hash of the name, nothing more) so research never re-adds them.
 - [ ] **Retention.** Set the post-retirement period and fill it in `privacy.html`.
-- [ ] **Hosting.** Choose a host and check where its logs are processed. If a non-EU host, confirm the transfer mechanism (e.g. EU–US Data Privacy Framework certification or SCCs).
+- [ ] **Hosting.** Hosted on GitHub Pages (GitHub, Inc., US), noted in `privacy.html`. Confirm the transfer mechanism for its visitor logs (EU–US Data Privacy Framework certification or SCCs), or move to an EU host.
 - [ ] **Site analytics.** None today. If added, use cookieless, EU-hosted analytics or add consent.
 - [ ] **UK.** UK GDPR mirrors the above. Check whether the operator needs to register and pay the ICO data protection fee.
 
